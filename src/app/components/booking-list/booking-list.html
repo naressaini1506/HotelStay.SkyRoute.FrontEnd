@@ -1,0 +1,15 @@
+<div class="container mt-4">
+  <h2>My Bookings</h2>
+  <div class="row">
+    <div class="col-md-4" *ngFor="let booking of bookings">
+      <mat-card>
+        <mat-card-title>{{ booking.provider }} - {{ booking.roomType }}</mat-card-title>
+        <mat-card-content>
+          <p>Check-In: {{ booking.checkIn | date }}</p>
+          <p>Check-Out: {{ booking.checkOut | date }}</p>
+          <p>Status: {{ booking.status }}</p>
+        </mat-card-content>
+      </mat-card>
+    </div>
+  </div>
+</div>

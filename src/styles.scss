@@ -1,1 +1,24 @@
 /* You can add global styles to this file, and also import other style files */
+@import "bootstrap/scss/bootstrap";
+@import "@angular/material/prebuilt-themes/indigo-pink.css";
+
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+mat-toolbar {
+  background: linear-gradient(90deg, #1976d2, #42a5f5);
+  color: white;
+}
+
+a.active-link {
+  font-weight: bold;
+  text-decoration: underline;
+}

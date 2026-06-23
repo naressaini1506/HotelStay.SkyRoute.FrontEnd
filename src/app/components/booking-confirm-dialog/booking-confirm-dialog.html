@@ -1,0 +1,14 @@
+
+<div class="p-4">
+<h2 mat-dialog-title>Confirm Booking</h2>
+<mat-dialog-content>
+  <p>Are you sure you want to book <strong>{{ data.propertyName }}</strong>?</p>
+  <p>Provider: {{ data.provider }}</p>
+  <p>Room Type: {{ data.roomType }}</p>
+  <p>Total Price: {{ data.totalStayPrice }}</p>
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+  <button mat-button (click)="cancel()">Cancel</button>
+  <button mat-raised-button color="primary" (click)="confirm()">Confirm</button>
+</mat-dialog-actions>
+</div>
